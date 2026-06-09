@@ -1,0 +1,4 @@
+proxy upload test
+user=root
+branch=proxy-upload-test-root-20260609161914
+time=2026-06-09T16:19:14+0800
